@@ -22,5 +22,9 @@ https://github.com/tpaviot/pythonocc-core
 
 https://senties-martinelli.com/software/cad-viewer
 
+https://discourse.jupyter.org/t/how-to-transform-a-jupyter-notebook-into-a-webapp/758/6
+
+
+
 
 
