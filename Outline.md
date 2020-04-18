@@ -20,5 +20,7 @@ https://mybinder.org/v2/gh/tpaviot/pythonocc-binderhub/master : jupyter with pyt
 
 https://github.com/tpaviot/pythonocc-core
 
+https://senties-martinelli.com/software/cad-viewer
+
 
 
