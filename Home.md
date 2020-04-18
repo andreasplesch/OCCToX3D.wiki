@@ -1,6 +1,6 @@
 # Welcome to the OCCToX3D wiki!
 
-## Outline
+## [Outline](https://github.com/andreasplesch/OCCToX3D/wiki/Outline)
 
 ## Ideas
 
