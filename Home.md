@@ -6,5 +6,6 @@
 
 ## Documentation
 
+https://raw.githack.com/tpaviot/pythonocc-documentation/master/api_doc/7.4.0beta/index.html
 
 ## Examples
