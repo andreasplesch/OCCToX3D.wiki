@@ -10,6 +10,8 @@ There may be ways to improve on the existing export as a secondary goal.
 
 OpenCascade itself has a VRML module which seems like the best option for a high quality export.
 
+NIST STEP File Analyzer also comes with a stp2x3d binary converter: https://github.com/usnistgov/SFA/blob/master/source/sfa-grafx3d.tcl#L592
+
 ## Existing resources
 
 https://www.opencascade.com/doc/occt-7.4.0/refman/html/toolkit_tkvrml.html : occ vrml
