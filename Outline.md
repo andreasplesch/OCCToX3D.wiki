@@ -14,6 +14,8 @@ NIST STEP File Analyzer also comes with a stp2x3d binary converter: https://gith
 
 ## Existing resources
 
+https://github.com/dblanding/kodacad: python to analyze step meta data with pythonocc
+
 https://www.opencascade.com/doc/occt-7.4.0/refman/html/toolkit_tkvrml.html : occ vrml
 
 https://github.com/tpaviot/pythonocc-binderhub/blob/master/Dockerfile#L1: how to build occ and pythonocc
