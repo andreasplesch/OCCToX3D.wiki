@@ -2,6 +2,10 @@
 
 ## [Outline](https://github.com/andreasplesch/OCCToX3D/wiki/Outline)
 
+## [Targets](https://github.com/andreasplesch/OCCToX3D/wiki/Targets)
+
+X3D is flexible enough to provide targeted presentations of diverse [use cases](https://github.com/andreasplesch/OCCToX3D/wiki/Targets).
+
 ## Ideas
 
 ## Documentation
