@@ -1,6 +1,6 @@
 ## Targets
 
-We can think of diverse use cases as targets for a X3D exports:
+We can think of diverse use cases as targets for X3D exports:
 
 ### optimized file size, fast rendering
 
